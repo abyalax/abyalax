@@ -1,16 +1,10 @@
 # **Hi there** 👋
 
-Feel free to message me for collaboration or just to chat about tech!
+**[Jump straight to my most recent Portfolio ↓](#portfolio)** — shipped projects, research, and tools.
 
-#### Pronouns: He/Him
+# Portfolio
 
-#### Fun fact: I used to be a **music enthusiast** before diving into tech, and I still listen to music while coding! 🎧
-
-I also love learning about new **productivity hacks** and **minimalism**.
-
-## Portfolio
-
-### 💼 Featured Projects
+## 💼 Featured Projects
 
 | Project                                                                                                                                             | Description                                                                                                                                    | Stack                                                     |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
@@ -23,7 +17,7 @@ I also love learning about new **productivity hacks** and **minimalism**.
 | [Kazu](https://github.com/abyalax/Github-Pages/tree/main/kazu) ([live](https://abyalax.github.io/Github-Pages/kazu/))                               | Offline-first PWA module — Service Worker precache, dark mode                                                                                  | `JavaScript` `PWA`                                        |
 | [Portfolio Site](https://profile-abya.vercel.app/)                                                                                                  | Personal developer profile site                                                                                                                | `Next.js`                                                 |
 
-### 🔬 Research (targeting SINTA 3 accredited journals)
+## 🔬 Research (targeting SINTA 3 accredited journals)
 
 | Project                                                                                       | Description                                                                                                   | Stack                     |
 | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------- |
@@ -31,7 +25,7 @@ I also love learning about new **productivity hacks** and **minimalism**.
 | [LSTM-Autoencoder-with-Attention](https://github.com/abyalax/LSTM-Autoencoder-with-Attention) | Hybrid LSTM-Autoencoder + Attention for real-time financial fraud detection (PaySim dataset)                  | `Python` `PyTorch`        |
 | [Software-Defect-Prediction](https://github.com/abyalax/Software-Defect-Prediction)           | Cross-domain generalization of CodeBERT & CodeT5-small for Just-in-Time defect prediction (Defectors dataset) | `Python` `Transformers`   |
 
-### 💻 Software & Tools
+## 💻 Software & Tools
 
 | Project                                                         | Description                                                                                                   | Stack                  |
 | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------- |
