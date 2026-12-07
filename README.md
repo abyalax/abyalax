@@ -1,11 +1,19 @@
 # **Hi there** 👋
 
 Feel free to message me for collaboration or just to chat about tech!
-#### 😄 Pronouns: He/Him
-#### ⚡ Fun fact: I used to be a **music enthusiast** before diving into tech, and I still listen to music while coding! 🎧  
+#### Pronouns: He/Him
+#### Fun fact: I used to be a **music enthusiast** before diving into tech, and I still listen to music while coding! 🎧  
 I also love learning about new **productivity hacks** and **minimalism**.
 
-<p>🚀 Tools and Technologies:</p>
+## Portfolio
+
+### 🔬 Research
+
+| Project | Description | Stack |
+|---|---|---|
+| [ZK-Credential](https://github.com/abyalax/ZK-Credential) | Privacy-preserving academic credential verification using zk-SNARKs (issuer binding, holder binding, replay protection) — undergraduate thesis | `Circom` `Hardhat` `TypeScript` `Express` `React` `Jotai` |
+
+<p>Tools and Technologies:</p>
 
 <p align="center">
   <!-- Core & Package Managers -->
@@ -64,7 +72,7 @@ I also love learning about new **productivity hacks** and **minimalism**.
 
 ---
 
-<p>🏗️ Architecture:</p>
+<p>Architecture:</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/REST%20API-%2342A5F5?style=for-the-badge&logo=fastapi&logoColor=white">
@@ -81,15 +89,15 @@ I also love learning about new **productivity hacks** and **minimalism**.
 
 ---
 
-### 📈 GitHub Stats:
+### GitHub Stats:
 
 ![Abyalax's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abyalax&show_icons=true&count_private=true&hide_title=true&hide=prs&theme=radical)
 
-### 🔥 GitHub Streaks:
+### GitHub Streaks:
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abyalax)
 
-## 📊 Most Used Languages
+## Most Used Languages
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abyalax&layout=compact&langs_count=10&theme=tokyonight)
 
