@@ -27,12 +27,10 @@
 
 ## 💻 Software & Tools
 
-| Project                                                         | Description                                                                                                   | Stack                  |
-| --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| [Nexora-Desktop](https://github.com/abyalax/Nexora-Desktop)     | Desktop environment add-ons: Dock, Finder, Dynamic Island                                                     | —                      |
-| [Nexora-Spotlight](https://github.com/abyalax/Nexora-Spotlight) | Standalone quick-search / spotlight launcher                                                                  | —                      |
-| WaveFlow-based music player                                     | Windows local music player with lyrics, cover art, recommendation engine, Windhawk dynamic-island integration | `Rust` `Tauri` `React` |
-| ESP32 box robot                                                 | Autonomous obstacle avoidance (HC-SR04) with Bluetooth manual override, simulated in Wokwi                    | `ESP32` `C++` `Wokwi`  |
+| Project                                                         | Description                                               | Stack |
+| --------------------------------------------------------------- | --------------------------------------------------------- | ----- |
+| [Nexora-Desktop](https://github.com/abyalax/Nexora-Desktop)     | Desktop environment add-ons: Dock, Finder, Dynamic Island | —     |
+| [Nexora-Spotlight](https://github.com/abyalax/Nexora-Spotlight) | Standalone quick-search / spotlight launcher              | —     |
 
 <p>Tools and Technologies:</p>
 
